@@ -20,6 +20,7 @@
   ],
   "ignorePaths": [
     "**/.cspell.json",
+    ".gitattributes",
     ".github/dependabot.yml",
     ".gitignore",
     ".pre-commit-config.yaml",

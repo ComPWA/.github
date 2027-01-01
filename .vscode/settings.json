@@ -1,7 +1,6 @@
 {
   "[git-commit]": {
-    "editor.rulers": [72],
-    "rewrap.wrappingColumn": 72
+    "editor.rulers": [72]
   },
   "[json]": {
     "editor.wordWrap": "on"
@@ -15,6 +14,5 @@
   "gitlens.telemetry.enabled": false,
   "python.terminal.activateEnvironment": false,
   "redhat.telemetry.enabled": false,
-  "rewrap.wrappingColumn": 88,
   "telemetry.telemetryLevel": "off"
 }
